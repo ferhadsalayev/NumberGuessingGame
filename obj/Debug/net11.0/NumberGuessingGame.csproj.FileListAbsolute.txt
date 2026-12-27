@@ -14,3 +14,4 @@ C:\Users\sevil\NumberGuessingGame\obj\Debug\net11.0\NumberGuessingGame.pdb
 C:\Users\sevil\NumberGuessingGame\obj\Debug\net11.0\NumberGuessingGame.genruntimeconfig.cache
 C:\Users\sevil\NumberGuessingGame\obj\Debug\net11.0\ref\NumberGuessingGame.dll
 C:\Users\sevil\NumberGuessingGame\obj\Debug\net11.0\NumberGu.C7F4E54F.Up2Date
+C:\Users\sevil\NumberGuessingGame\obj\Debug\net11.0\NumberGuessingGame.sourcelink.json
